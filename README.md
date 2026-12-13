@@ -49,9 +49,15 @@ Muse 总调度参考图：
 - 模型接入全维度含大陆模型，免费额度优先、自动轮换；左上角数据表不溢出。
 - 缓存优化：重开秒显、后台刷新、失败重试。
 
-## 安装
+## 安装（不用懂技术）
 
-把本目录放到 Muse 自定义技能目录 `~/workspace/custom-skills/ai_office_space/`，包含 `SKILL.md`、`skill.yaml`、`references/build-spec.md` 与 `screenshots/`。
+把这个仓库链接丢给你的 Muse，发一句：
+
+> 帮我安装这个技能，再帮我做成空间：https://github.com/a150157444441-source/JcALEX
+
+Muse 会自己下载、安装，然后按同一套规范生成同款 AI 办公室空间。装好后说一句「建一个 AI 办公室空间」即可。
+
+手动安装（懂目录结构的人）：把本目录放到 Muse 自定义技能目录 `~/workspace/custom-skills/ai_office_space/`，包含 `SKILL.md`、`skill.yaml`、`references/build-spec.md` 与 `screenshots/`。
 
 ## 文件
 
