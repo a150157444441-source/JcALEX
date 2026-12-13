@@ -49,3 +49,12 @@
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## 最新定版（2026-12-13 11:38 空间版，审计通过）
+
+- 三层二维立体大房子（非真 3D）：三楼总调度层、二楼主力层、一楼常驻层，每层 4 间办公室加中间休息区/茶水间；总调度 Muse 在三楼 C 位。此条取代旧文「总调度在二楼、外部模型在一楼」的两层说法。
+- 12 位人物为用户参考图原样切图（去底 webp），网格蒙皮骨骼物理驱动：步态摆腿摆臂、坐姿折腿、躺沙发、呼吸、头发滞后、裙摆摆动、转身弹簧、眼带收拢眨眼，无脸部贴片、不得程序化重画。
+- 功能定版：左上额度·任务统计面板（手机默认收起为摘要条）、底部微信式聊天框调度派活、完整上下文追问、任务全文查看、完成提醒、成员名单左右滑、点 AI 飞到跟前、拖动平移与双指/滚轮缩放、底部四键（回全景/聊天记录/刷新状态/接入模型）。
+- 模型接入只登记状态与密钥档案，绝不存密钥明文；免费额度文案保留「以各平台为准」。
+- 本空间在 Muse 内构建，源码含本机 file: 依赖路径，外部不可直接照抄安装；复刻时按本规范在 Muse 里重新生成，依赖来源由 Muse 环境提供。
+- 同步技能与仓库时绝不上传任务数据、密钥、账号提示、聊天记录或数据库文件；展示截图必须为当前实际版运行画面。
